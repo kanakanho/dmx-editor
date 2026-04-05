@@ -8,14 +8,17 @@
     "build": "tsc && vite build",
     "preview": "vite preview",
     "tauri": "tauri",
-    "lint": "eslint",
-    "lint:fix": "eslint --fix"
+    "lint": "eslint src *.ts *.mjs",
+    "lint:fix": "eslint src *.ts *.mjs --fix"
   },
   "dependencies": {
+    "@radix-ui/themes": "^3.3.0",
     "@tauri-apps/api": "^2",
     "@tauri-apps/plugin-opener": "^2",
+    "jotai": "^2.12.5",
     "react": "^19.1.0",
-    "react-dom": "^19.1.0"
+    "react-dom": "^19.1.0",
+    "three": "^0.180.0"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^8.0.0",
@@ -24,6 +27,7 @@
     "@types/node": "^25.5.2",
     "@types/react": "^19.1.8",
     "@types/react-dom": "^19.1.6",
+    "@types/three": "^0.183.1",
     "@vitejs/plugin-react": "^4.6.0",
     "babel-plugin-react-compiler": "^1.0.0",
     "eslint": "^10.2.0",

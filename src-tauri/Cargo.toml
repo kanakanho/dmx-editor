@@ -26,3 +26,7 @@ tauri = { version = "2", features = [] }
 tauri-plugin-opener = "2"
 serde = { version = "1", features = [ "derive" ] }
 serde_json = "1"
+toml = "0.8"
+midir = "0.10"
+rosc = "0.10"
+serialport = "4"
